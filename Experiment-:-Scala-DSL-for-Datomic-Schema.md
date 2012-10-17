@@ -2,7 +2,7 @@
 
 ```clojure
 [
- ;; community
+ ;; person
 
  {:db/id #db/id[:db.part/db]
   :db/ident :person/name
