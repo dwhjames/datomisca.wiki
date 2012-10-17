@@ -24,6 +24,7 @@
  [:db/add #db/id[:db.part/user] :db/ident :person.character/dumb]
  [:db/add #db/id[:db.part/user] :db/ident :person.character/violent]
  [:db/add #db/id[:db.part/user] :db/ident :person.character/weak]
+]
 ```
 
 ## Scala DSL Experiment
