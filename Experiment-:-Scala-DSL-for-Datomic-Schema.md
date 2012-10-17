@@ -42,7 +42,7 @@ val schema = Schema (
     _db/'ident              -> _person/'name,
     _db/'valueType          -> _db.typ/'string,
     _db/'cardinality        -> _db.cardinality/'one,
-    _db/'doc                -> "\"A unique person name\"", 
+    _db/'doc                -> "\\"A unique person name\\"", 
     _db.install/'_attribute -> _db.part/'db
   ),
   _db/add( 
@@ -50,7 +50,7 @@ val schema = Schema (
     _db/'ident              -> _person/'character,
     _db/'valueType          -> _db.typ/'ref,
     _db/'cardinality        -> _db.cardinality/'many,
-    _db/'doc                -> "\"Traits of character\"", 
+    _db/'doc                -> "\\"Traits of character\\"", 
     _db.install/'_attribute -> _db.part/'db
   ),
   
