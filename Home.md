@@ -1,11 +1,11 @@
 Welcome to the Scala Datomic Driver wiki!
 
-[Step #1 : Scala DSL for Datomic Schema](https://github.com/pellucidanalytics/datomic/wiki/Experiment-%231-:-Scala-DSL-for-Datomic-Schema)
+[Step #1 : Scala DSL for Datomic Schema](https://github.com/pellucidanalytics/datomic/wiki/Step-%231-:-Scala-DSL-for-Datomic-Schema)
 
-[Step #2 : Query results superficial typing](https://github.com/pellucidanalytics/datomic/wiki/Experiment-%232-:-Query-results-superficial-typing)
+[Step #2 : Query results superficial typing](https://github.com/pellucidanalytics/datomic/wiki/Step-%232-:-Query-results-superficial-typing)
 
-[Step #3 : Parsing Datomic Query into Scala AST](https://github.com/pellucidanalytics/datomic/wiki/Experiment-%233-:-Parsing-Datomic-Query-into-Scala-AST)
+[Step #3 : Parsing Datomic Query into Scala AST](https://github.com/pellucidanalytics/datomic/wiki/Step-%233-:-Parsing-Datomic-Query-into-Scala-AST)
 
-[Step #4 : Query Parsing, Serializing, Executing, Mapping results on custom Scala Types (DatomicData)](https://github.com/pellucidanalytics/datomic/wiki/Experiment-%234-:-Query-Parsing,-Serializing,-Executing,-Mapping-results-on-custom-Scala-Types-%28DatomicData%29)
+[Step #4 : Query Parsing, Serializing, Executing, Mapping results on custom Scala Types (DatomicData)](https://github.com/pellucidanalytics/datomic/wiki/Step-%234-:-Query-Parsing,-Serializing,-Executing,-Mapping-results-on-custom-Scala-Types-%28DatomicData%29)
 
-[Step #5 : Compile time Query parsing with Scala Macro](https://github.com/pellucidanalytics/datomic/wiki/Experiment-%235-:-Compile-time-Query-parsing-with-Scala-Macro)
+[Step #5 : Compile time Query parsing with Scala Macro](https://github.com/pellucidanalytics/datomic/wiki/Step-%235-:-Compile-time-Query-parsing-with-Scala-Macro)
