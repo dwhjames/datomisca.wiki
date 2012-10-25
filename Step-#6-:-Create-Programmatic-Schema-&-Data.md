@@ -34,12 +34,14 @@
         case e => println(e.getMessage)
       }
 
+      val toto = AddEntity(DId(Partition.USER))(
+        Keyword(person, "name") -> DString("toto"),
+        Keyword(person, "age") -> DLong(30L),
+        Keyword(person, "character") -> DSeq(weak.ident, dumb.ident)
+      )
+
       connection.transact(
-        AddEntity(DId(Partition.USER))(
-          Keyword(person, "name") -> DString("toto"),
-          Keyword(person, "age") -> DLong(30L),
-          Keyword(person, "character") -> DSeq(weak.ident, dumb.ident)
-        ),
+        toto,
         AddEntity(DId(Partition.USER))(
           Keyword(person, "name") -> DString("tutu"),
           Keyword(person, "age") -> DLong(54L),
@@ -61,11 +63,23 @@
           :where  [ ?e :person/name "toto" ] 
         ]
       """).map {
-        case List(e: DLong) => 
-        val entity = database.entity(e)
-        println("Found entity: "+ e + " - e:" + entity.get(":db/age") )
+        case List(totoId: DLong) => 
+          connection.transact(
+            RetractEntity(totoId)
+          ).map{ tx => 
+            println("Retracted data... TX:%s".format(tx))
+
+            q2("""
+              [ :find ?e
+                :where  [ ?e :person/name "toto" ] 
+              ]
+            """).isEmpty must beTrue
+          }.recover{
+            case e => println(e.getMessage)
+          }
       }
 
+      
       success
     }
   }
