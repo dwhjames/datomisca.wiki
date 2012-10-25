@@ -9,3 +9,5 @@ Welcome to the Scala Datomic Driver wiki!
 [Step #4 : Query Parsing, Serializing, Executing, Mapping results on custom Scala Types (DatomicData)](https://github.com/pellucidanalytics/datomic/wiki/Step-%234-:-Query-Parsing,-Serializing,-Executing,-Mapping-results-on-custom-Scala-Types-%28DatomicData%29)
 
 [Step #5 : Compile time Query parsing with Scala Macro](https://github.com/pellucidanalytics/datomic/wiki/Step-%235-:-Compile-time-Query-parsing-with-Scala-Macro)
+
+[Step #6 : Create Programmatic Schema & Data](https://github.com/pellucidanalytics/datomic/wiki/Step-%236-:-Create-Programmatic-Schema---Data)
