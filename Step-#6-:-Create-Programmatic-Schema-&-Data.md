@@ -34,14 +34,12 @@
         case e => println(e.getMessage)
       }
 
-      val toto = AddEntity(DId(Partition.USER))(
-        Keyword(person, "name") -> DString("toto"),
-        Keyword(person, "age") -> DLong(30L),
-        Keyword(person, "character") -> DSeq(weak.ident, dumb.ident)
-      )
-
       connection.transact(
-        toto,
+        AddEntity(DId(Partition.USER))(
+          Keyword(person, "name") -> DString("toto"),
+          Keyword(person, "age") -> DLong(30L),
+          Keyword(person, "character") -> DSeq(weak.ident, dumb.ident)
+        ),
         AddEntity(DId(Partition.USER))(
           Keyword(person, "name") -> DString("tutu"),
           Keyword(person, "age") -> DLong(54L),
