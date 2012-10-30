@@ -20,12 +20,14 @@
         )
       )
 
-      Datomic.addEntity(id)(
+      val id2 = DId(Partition.USER)
+
+      Datomic.addEntity(id2)(
         KW(":person/name") -> "toto",
         KW(":person/age") -> 30L,
         KW(""":person/character""") -> Seq(weak, dumb)
       ) must beEqualTo(
-        AddEntity(id)(
+        AddEntity(id2)(
           Keyword(person, "name") -> DString("toto"),
           Keyword(person, "age") -> DLong(30L),
           Keyword(person, "character") -> DSeq(weak.ident, dumb.ident)
