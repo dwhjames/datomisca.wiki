@@ -11,3 +11,5 @@ Welcome to the Scala Datomic Driver wiki!
 [Step #5 : Compile time Query parsing with Scala Macro](https://github.com/pellucidanalytics/datomic/wiki/Step-%235-:-Compile-time-Query-parsing-with-Scala-Macro)
 
 [Step #6 : Create Programmatic Schema & Data](https://github.com/pellucidanalytics/datomic/wiki/Step-%236-:-Create-Programmatic-Schema-&-Data)
+
+[Step #7 : Improve AddEntity syntax](https://github.com/pellucidanalytics/datomic/wiki/Step-%237-:-Improve-Entity-syntax)
