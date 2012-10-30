@@ -23,9 +23,7 @@
       Datomic.addEntity(id)(
         KW(":person/name") -> "toto",
         KW(":person/age") -> 30L,
-        KW("""
-          person/character
-        """) -> Seq(weak, dumb)
+        KW(""":person/character""") -> Seq(weak, dumb)
       ) must beEqualTo(
         AddEntity(id)(
           Keyword(person, "name") -> DString("toto"),
