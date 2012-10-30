@@ -1,5 +1,5 @@
 ```scala
-val person = new Namespace("person") {
+      val person = new Namespace("person") {
         val character = Namespace("person.character")
       }
 
