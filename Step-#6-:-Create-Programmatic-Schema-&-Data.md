@@ -18,7 +18,7 @@
       val clever = AddIdent(Keyword(person.character, "clever"))
       val dumb = AddIdent(Keyword(person.character, "dumb"))
 
-      val schema = Schema(
+      val schema = Seq(
         Attribute( Keyword(Namespace("person"), "name"), SchemaType.string, Cardinality.one).withDoc("Person's name"),
         Attribute( Keyword(Namespace("person"), "age"), SchemaType.long, Cardinality.one).withDoc("Person's age"),
         Attribute( Keyword(Namespace("person"), "character"), SchemaType.ref, Cardinality.many).withDoc("Person's characterS"),
@@ -28,7 +28,7 @@
         dumb
       )
 
-      connection.provisionSchema(schema).map{ tx => 
+      connection.transact(schema).map{ tx => 
         println("Provisioned schema... TX:%s".format(tx))
 
         connection.transact(
@@ -57,7 +57,7 @@
           [ :find ?e
             :where [ ?e :person/name "toto" ] 
           ]
-        """).prepare().execute().map {
+        """).all().execute().map {
           case List(totoId: DLong) => 
             connection.transact(
               RetractEntity(totoId)
