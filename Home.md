@@ -13,3 +13,5 @@ Welcome to the Scala Datomic Driver wiki!
 [Step #6 : Create Programmatic Schema & Data](https://github.com/pellucidanalytics/datomic/wiki/Step-%236-:-Create-Programmatic-Schema-&-Data)
 
 [Step #7 : Improve AddEntity syntax](https://github.com/pellucidanalytics/datomic/wiki/Step-%237-:-Improve-Entity-syntax)
+
+[Step #8 : Integrating Future for Reactive API](https://github.com/pellucidanalytics/datomic/wiki/Step-%238-:-integrating-Future-for-Reactive-API)
