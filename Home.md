@@ -15,3 +15,6 @@ Welcome to the Scala Datomic Driver wiki!
 [Step #7 : Improve AddEntity syntax](https://github.com/pellucidanalytics/datomic/wiki/Step-%237-:-Improve-Entity-syntax)
 
 [Step #8 : Integrating Future for Reactive API](https://github.com/pellucidanalytics/datomic/wiki/Step-%238-:-integrating-Future-for-Reactive-API)
+
+[Step #9 : Resolving Ids after transactions](https://github.com/pellucidanalytics/datomic/wiki/Step-%239-:-Resolving-Ids-after-transactions)
+
