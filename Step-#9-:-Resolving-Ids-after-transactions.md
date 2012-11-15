@@ -7,9 +7,6 @@
           person / "age" -> 30
         )
       ).flatMap{ tx => 
-        println("Provisioned data... TX:%s".format(tx))
-
-        println("Resolved Id for toto: temp(%s) real(%s)".format(idToto.toNative, tx.resolve(idToto)))
 
         tx.resolve(idToto).map { totoId => 
           transact(
