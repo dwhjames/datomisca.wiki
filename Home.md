@@ -18,3 +18,4 @@ Welcome to the Scala Datomic Driver wiki!
 
 [Step #9 : Resolving Ids after transactions](https://github.com/pellucidanalytics/datomic/wiki/Step-%239-:-Resolving-Ids-after-transactions)
 
+[Step #10 : Entity Mapping](https://github.com/pellucidanalytics/datomic/wiki/Step-%2310-:-Entity-mapping)
