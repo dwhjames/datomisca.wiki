@@ -1,6 +1,6 @@
 Welcome to the Scala Datomic Driver wiki!
 
-[Step #1 : Scala DSL for Datomic Schema](https://github.com/pellucidanalytics/datomic/wiki/Step-%231-:-Scala-DSL-for-Datomic-Schema)
+[Step #1 : Scala DSL for Datomic Schema](https://github.com/dwhjames/datomisca/wiki/Step-%231-:-Scala-DSL-for-Datomic-Schema)
 
 [Step #2 : Query results superficial typing](https://github.com/pellucidanalytics/datomic/wiki/Step-%232-:-Query-results-superficial-typing)
 
